@@ -1,0 +1,36 @@
+id,tipo,fecha_lectura,estado_lectura,precio_publicado,moneda,modelo_precio,iva_indicado,hotel,noches,traslados,vuelo,medicacion,prp,interprete_idioma,medico_categoria,antes_despues_presencia,antes_despues_imagenes_en_pagina,cifra_exito,garantia,limite_grafts,precio_tachado_u_oferta_limitada,comparable_sin_vuelo_eur,comparable_con_vuelo_eur,cambio_vs_2026-09-30
+P01,Klinik,2026-11-10,lesbar,ab,EUR,tramos,nein,ja,ja,ja,nein,ja,ja,ja,C,ja,ja,ja,ja,ja,nein,3000-3499,,sin_cambio
+P02,Klinik,2026-11-10,lesbar,importe,EUR,paquete,nein,ja,,ja,nein,nein,nein,nein,B,ja,ja,nein,nein,nein,ja,3000-3499,,campo_cambia
+P03,Klinik,2026-11-10,lesbar,ab,EUR,por_graft,nein,ja,,ja,nein,nein,ja,ja,A,ja,nein,nein,nein,ja,nein,2500-2999,,sin_cambio
+P04,Klinik,2026-11-10,lesbar,no,USD,n/a,ja,ja,ja,ja,nein,ja,ja,ja,C,ja,ja,ja,ja,nein,nein,,,sin_cambio
+P05,Klinik,2026-11-10,lesbar,importe,EUR,por_graft,ja,ja,ja,ja,nein,ja,ja,ja,A,ja,nein,nein,nein,nein,nein,2000-2499,,campo_cambia
+P06,Klinik,2026-11-10,lesbar,importe,EUR,tramos,nein,ja,ja,ja,nein,ja,ja,ja,C,ja,nein,nein,nein,ja,nein,3500-3999,,precio_baja
+P07,Klinik,2026-11-10,lesbar,importe,EUR,paquete,nein,ja,ja,ja,nein,ja,ja,ja,A,ja,ja,nein,nein,nein,ja,2000-2499,,sin_cambio
+P08,Klinik,2026-11-10,lesbar,importe,EUR,paquete,nein,ja,,ja,nein,nein,gegen_aufpreis,nein,D,ja,nein,nein,nein,nein,ja,2000-2499,,sin_cambio
+P09,Vermittler,2026-11-10,lesbar,ab,EUR,por_graft,nein,gegen_aufpreis,ja,ja,nein,ja,nein,ja,A,ja,nein,nein,nein,ja,nein,,,sin_cambio
+P10,Klinik,2026-11-10,lesbar,ab,EUR,paquete,nein,ja,ja,ja,nein,ja,ja,ja,B,ja,nein,nein,ja,nein,nein,2000-2499,,campo_cambia
+P11,Klinik,2026-11-10,lesbar,ab,EUR,paquete,nein,ja,ja,ja,nein,ja,ja,ja,A,ja,nein,nein,ja,nein,nein,,,campo_cambia
+P12,Klinik,2026-11-10,lesbar,ab,USD,paquete,nein,ja,ja,ja,nein,ja,ja,nein,D,ja,nein,nein,ja,nein,nein,,,sin_cambio
+P13,Vermittler,2026-11-10,lesbar,no,,n/a,nein,ja,,ja,ja,ja,ja,ja,D,ja,nein,nein,nein,nein,nein,,,sin_cambio
+P14,Klinik,2026-11-10,lesbar,importe,EUR,paquete,nein,ja,,ja,nein,nein,ja,ja,C,ja,nein,nein,ja,nein,nein,2500-2999,,precio_baja
+P15,Klinik,2026-11-10,lesbar,no,,n/a,nein,ja,,ja,ja,ja,gegen_aufpreis,ja,D,ja,nein,nein,ja,nein,nein,,,sin_cambio
+P16,Klinik,2026-11-10,lesbar,ab,EUR,paquete,nein,ja,,ja,nein,nein,ja,ja,C,ja,nein,nein,nein,nein,nein,2500-2999,,sin_cambio
+P17,Klinik,2026-11-10,lesbar,ab,USD,paquete,nein,ja,ja,ja,nein,ja,ja,ja,C,ja,ja,nein,nein,nein,nein,,,sin_cambio
+P18,Vermittler,2026-11-10,lesbar,ab,EUR,paquete,nein,nein,,nein,nein,nein,nein,nein,D,ja,nein,nein,nein,nein,nein,,,sin_cambio
+P19,Vermittler,2026-11-10,lesbar,no,,n/a,nein,ja,ja,ja,nein,ja,ja,nein,D,nein,nein,nein,nein,nein,nein,,,sin_cambio
+P20,Klinik,2026-11-10,lesbar,ab,EUR,paquete,nein,ja,ja,ja,nein,ja,nein,ja,C,ja,ja,nein,ja,nein,ja,2500-2999,,campo_cambia
+P21,Klinik,2026-11-10,lesbar,ab,EUR,paquete,nein,ja,ja,ja,nein,ja,ja,nein,A,ja,nein,nein,nein,ja,nein,2500-2999,,precio_baja
+P22,Klinik,2026-11-10,lesbar,importe,EUR,paquete,nein,ja,,ja,ja,nein,ja,ja,D,ja,nein,nein,nein,nein,nein,,2500-2999,sin_cambio
+P23,Klinik,2026-11-10,lesbar,importe,EUR,tramos,nein,ja,,ja,nein,ja,nein,nein,A,ja,nein,nein,nein,ja,nein,3000-3499,,sin_cambio
+P24,Klinik,2026-11-10,lesbar,no,,n/a,nein,ja,,ja,nein,nein,nein,ja,D,ja,ja,nein,ja,nein,nein,,,sin_cambio
+P25,Vermittler,2026-11-10,lesbar,ab,EUR,paquete,nein,ja,,ja,nein,nein,nein,ja,D,ja,nein,nein,nein,nein,nein,1500-1999,,sin_cambio
+P26,Klinik,2026-11-10,lesbar,ab,EUR,paquete,nein,ja,ja,ja,nein,nein,nein,nein,C,ja,ja,nein,nein,nein,nein,2000-2499,,sin_cambio
+P27,Klinik,2026-11-10,lesbar,no,,n/a,nein,ja,ja,ja,nein,ja,nein,ja,C,ja,ja,nein,nein,nein,nein,,,campo_cambia
+P28,Klinik,2026-11-10,lesbar,no,USD,n/a,nein,ja,,ja,ja,ja,ja,ja,D,ja,nein,nein,nein,nein,nein,,,sin_cambio
+P29,Klinik,2026-11-10,lesbar,ab,USD,paquete,nein,ja,ja,ja,nein,ja,ja,ja,C,ja,nein,nein,nein,nein,nein,,,campo_cambia
+X01,Klinik,2026-11-10,nicht lesbar,,,n/a,,,,,,,,,,,,,,,,,,campo_cambia
+X02,Klinik,2026-11-10,nicht lesbar,,,n/a,,,,,,,,,,,,,,,,,,campo_cambia
+X03,Klinik,2026-11-10,nicht lesbar,,,n/a,,,,,,,,,,,,,,,,,,campo_cambia
+X04,Klinik,2026-11-10,nicht lesbar,,,n/a,,,,,,,,,,,,,,,,,,campo_cambia
+X05,Sonstiges,2026-11-10,ausgeschlossen,,,n/a,,,,,,,,,,,,,,,,,,campo_cambia
+X06,Sonstiges,2026-11-10,ausgeschlossen,,,n/a,,,,,,,,,,,,,,,,,,campo_cambia
