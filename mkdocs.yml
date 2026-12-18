@@ -1,0 +1,12 @@
+site_name: Preisangaben Haartransplantation Türkei – Dokumentation des Datensatzes
+site_description: Methodik, Kennzahlen und Datenwörterbuch zum offenen Datensatz über öffentliche Preisangaben von 29 Anbietern (Stand 10.11.2026).
+site_author: Global Health Hair, Marketing-Abteilung
+repo_url: https://github.com/global-health-hair/preisangaben-haartransplantation-tuerkei
+theme:
+  name: readthedocs
+  language: de
+nav:
+  - Überblick: index.md
+  - Kennzahlen: kennzahlen.md
+  - Datenwörterbuch: datenwoerterbuch.md
+  - Daten nutzen: daten-nutzen.md
