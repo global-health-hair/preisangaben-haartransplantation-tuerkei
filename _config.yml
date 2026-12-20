@@ -1,0 +1,5 @@
+lang: de-DE
+plugins: [jekyll-seo-tag, jekyll-sitemap]
+webmaster_verifications:
+  google: V4zZ1DwemnClCk-Tkki_ADlAHkkBQdbh92B8-lS-wPw
+  
